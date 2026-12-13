@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "date": "2026-12-13",
+      "topic": "冬天暖腳，別讓熱變成傷：糖友避免低溫燙傷",
+      "tags": "糖尿病 冬天 足部照護 神經病變 低溫燙傷 熱水袋 暖暖包 泡腳",
+      "player": "https://tsn4830-ui.github.io/dm-line-edu-media/2026-12-13/play.html",
+      "card": "https://tsn4830-ui.github.io/dm-line-edu-media/2026-12-13/card.jpg",
+      "thumb": "https://tsn4830-ui.github.io/dm-line-edu-media/2026-12-13/card_preview.jpg",
+      "audio": "https://tsn4830-ui.github.io/dm-line-edu-media/2026-12-13/audio_short.m4a"
+    },
+    {
       "date": "2026-12-06",
       "topic": "量血糖前先洗手：別讓手上的甜味騙了數字",
       "tags": "糖尿病 血糖機 指尖血糖 洗手 血糖監測 假性高血糖 居家照護",
