@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "date": "2026-12-20",
+      "topic": "冬至吃湯圓：換主食、少甜湯，血糖更安穩",
+      "tags": "糖尿病 冬至 湯圓 醣類代換 營養標示 飯後活動",
+      "player": "https://tsn4830-ui.github.io/dm-line-edu-media/2026-12-20/play.html",
+      "card": "https://tsn4830-ui.github.io/dm-line-edu-media/2026-12-20/card.jpg",
+      "thumb": "https://tsn4830-ui.github.io/dm-line-edu-media/2026-12-20/card_preview.jpg",
+      "audio": "https://tsn4830-ui.github.io/dm-line-edu-media/2026-12-20/audio_short.m4a"
+    },
+    {
       "date": "2026-12-13",
       "topic": "冬天暖腳，別讓熱變成傷：糖友避免低溫燙傷",
       "tags": "糖尿病 冬天 足部照護 神經病變 低溫燙傷 熱水袋 暖暖包 泡腳",
