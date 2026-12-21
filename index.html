@@ -61,7 +61,12 @@
   function filter(){
     var k=q.value.trim().toLowerCase();
     var items=!k?EP:EP.filter(function(e){
-      return ((e.topic||'')+' '+(e.tags||'')).toLowerCase().indexOf(k)>=0;
+      var tags=(e.tags||'').toLowerCase();
+      if(['低血糖','運動','飲食','用藥'].includes(k)){
+        var categories=Array.isArray(e.categories)?e.categories:tags.split(/[、，,\s]+/);
+        return categories.includes(k);
+      }
+      return ((e.topic||'')+' '+tags).toLowerCase().includes(k);
     });
     render(items);
   }
